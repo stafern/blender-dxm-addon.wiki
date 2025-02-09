@@ -34,7 +34,12 @@ If you want to change the position of the mesh, you can set the origin after mov
 ![gif04](https://github.com/user-attachments/assets/e2b64729-4e5b-4b52-b811-c7877c37c4f9)
 ![pic02](https://github.com/user-attachments/assets/247e8db5-3526-4a18-bfd8-85a6673d8a55)
 
-
+# Bone editing and skinning
+under construction
+# Texturing and Exporting
+under construction
+# Troubleshooting
+under construction
 
 
 
