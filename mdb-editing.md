@@ -14,13 +14,13 @@ The writer has no general 3D modeling experience, so please point out any errors
 
 # 0.Exercise: simply add a mesh
 0-1. Import the base model file.<br>
-It might be a good idea to export as is without doing anything first and see if the game can be loaded.<br>
+It might be a good idea to export as is without doing anything first and see if the game can be loaded.<br><br>
 0-2. Try adding a mesh. It can be anything.
-![gif01](https://github.com/user-attachments/assets/785b8c90-66de-4779-b86f-93a5122692b4)
+![gif01](https://github.com/user-attachments/assets/785b8c90-66de-4779-b86f-93a5122692b4)<br>
 0-3. Parent the added mesh to the base model.(Drag and drop while holding Shift)
-![gif02](https://github.com/user-attachments/assets/9ee02325-547e-4b9f-9c14-642ea5d23219)
+![gif02](https://github.com/user-attachments/assets/9ee02325-547e-4b9f-9c14-642ea5d23219)<br>
 0-4. Set bones and materials on the mesh.
-![gif03](https://github.com/user-attachments/assets/091be69b-77be-488d-ade6-b77733c46957)
+![gif03](https://github.com/user-attachments/assets/091be69b-77be-488d-ade6-b77733c46957)<br>
 0-5. Export mdb.<br>
 ![pic01](https://github.com/user-attachments/assets/83af473b-d267-44f1-ba81-175d4f3d6e6b)<br>
 Now I don't know why there are transparent areas in the textures.<br><br>
@@ -30,14 +30,14 @@ If you want to change the position of the mesh, you can set the origin after mov
 
 # Model Swapping
 ## 1.Model merging
-Let's try swapping between mdb files in EDF5.<br>
+Let's try swapping between mdb files in EDF5.<br><br>
 1-1. Import the base model and additional models.<br>
 1-2. The bones of the additional model are deleted and the bones of the base model are assigned.<br>
    The additional model is then parented to the base model.(Drag and drop while holding Shift)<br>
 ![gif05](https://github.com/user-attachments/assets/3042bbf5-da41-4883-bc4d-541459fc666c)<br>
 
 ## 2.Bone editing and skinning
-This item is somewhat time consuming, so if you are not familiar with it, you may delete the vertex group and skip it.<br>
+This item is time consuming, so if you are not familiar with it, skip to **3.Texturing and Exporting**.<br><br>
 2-1. First, understand where exactly each vertex group indicates.<br>
 ![gif06](https://github.com/user-attachments/assets/d1c2b46b-6a3e-416b-b117-5090f7fe23a1)<br>
 ![gif07](https://github.com/user-attachments/assets/615c292a-0683-40fb-b322-7b1a828a3d00)<br>
@@ -49,6 +49,7 @@ This item is somewhat time consuming, so if you are not familiar with it, you ma
 **However, this item should be skipped because it caused problems in this example.**<br>
 ![gif11](https://github.com/user-attachments/assets/ef28f9e0-a3e9-4339-aca0-0456beec70be)<br>
 2-4. The next step is to move the bones to fit the mesh of the additional model.<br>
+(Press the N key to bring up the sidebar.)<br>
 ![gif12](https://github.com/user-attachments/assets/48dc565d-3ec1-4eac-8cd7-769eb5ecbf8d)<br>
 ![gif13](https://github.com/user-attachments/assets/1d895694-ec88-4201-b3ec-a4be57586beb)<br>
 ![gif14-2](https://github.com/user-attachments/assets/fd4f39a6-586c-4e41-a8c1-d3a0fefa1f16)
@@ -73,7 +74,8 @@ If you had skipped section 2 and deleted the vertex group, you would see a T-pos
 The cause is not yet known. If the cause is that you applied a vertex group, you can remove it.<br>
 If the cause is unknown, the last resort is to convert the mdb file to xml and set BLENDWEIGHT to 1,0,0,0.<br>
 Note that this method may solve the problem, but the smoothness of the animation will be lost.<br>
-![fig04](https://github.com/user-attachments/assets/a3be138f-f792-4b58-9815-ec3e1bca32aa)
+![fig04](https://github.com/user-attachments/assets/a3be138f-f792-4b58-9815-ec3e1bca32aa)<br>
+![pic05](https://github.com/user-attachments/assets/f81e5c21-f228-48e9-81db-a1d6d5b6f35e)
 
 ### How to make the model huge or small
 under construction
