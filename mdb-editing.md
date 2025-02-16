@@ -1,12 +1,15 @@
-Note on EDF model(mdb) editing.<br>
+Note on EDF model(mdb) editing.<br><br>
 So far, the results are summarized based on the confirmation results in EDF5.<br>
-I heard that there is a tool for EDF6 as well, and will check it out later.<br>
+I did the same verification in EDF6 and it seemed to work the same way for mesh and bone manipulation.<br>
+However, it was not yet practical due to shader issues.<br><br>
 The writer has no general 3D modeling experience, so please point out any errors.<br>
 
 # Tools
 * [Unnamed EDF Tool](https://github.com/AUK233/edf-tools)
 > Can decompress and compress mrab and rab files into model files.<br>
-> Can decompress and compress mdb files(EDF4.1,EDF5,EDF6) in xml file format.
+> Can decompress and compress mdb files(EDF4.1,EDF5,EDF6) in xml file format.<br>
+> Can decompress and compress cas files in xml file format.<br>
+> Bone remapping and model scaling tools appear to be available(although I'm not sure how to use them).
 * [Blender MDB Plugin](https://github.com/Smileynator/blender-mdb-addon)
 > Can import and export mdb files in Blender.
 * [Blender DXM Plugin](https://github.com/stafern/blender-dxm-addon)
@@ -22,6 +25,7 @@ It might be a good idea to export as is without doing anything first and see if 
 0-4. Set bones and materials on the mesh.
 ![gif03](https://github.com/user-attachments/assets/091be69b-77be-488d-ade6-b77733c46957)<br>
 0-5. Export mdb.<br>
+Note that the game will naturally crash if you make the mistake of choosing between EDF5 and EDF6 formats when exporting.<br>
 ![pic01](https://github.com/user-attachments/assets/83af473b-d267-44f1-ba81-175d4f3d6e6b)<br>
 Now I don't know why there are transparent areas in the textures.<br><br>
 If you want to change the position of the mesh, you can set the origin after moving it.
@@ -30,14 +34,18 @@ If you want to change the position of the mesh, you can set the origin after mov
 
 # Model Swapping
 ## 1.Model merging
-Let's try swapping between mdb files in EDF5.<br><br>
+Let's try swapping between mdb files in EDF5.<br>
+> Base model: p501_ranger_typeB.mdb in ARMYSOLDIER.mrab<br>
+> Additional model: man01.mdb in MAN01.rab<br>
+
 1-1. Import the base model and additional models.<br>
 1-2. The bones of the additional model are deleted and the bones of the base model are assigned.<br>
-   The additional model is then parented to the base model.(Drag and drop while holding Shift)<br>
+The additional model is then parented to the base model.(Drag and drop while holding Shift)<br>
 ![gif05](https://github.com/user-attachments/assets/3042bbf5-da41-4883-bc4d-541459fc666c)<br>
 
 ## 2.Bone editing and skinning
-This item is time consuming, so if you are not familiar with it, skip to **3.Texturing and Exporting**.<br><br>
+This item is time consuming, so if you are not familiar with it, skip to **3.Texturing and Exporting**.<br>
+[Unnamed EDF Tool](https://github.com/AUK233/edf-tools) seems to have bone remapping tool, so you might want to check that out as well.<br><br>
 2-1. First, understand where exactly each vertex group indicates.<br>
 ![gif06](https://github.com/user-attachments/assets/d1c2b46b-6a3e-416b-b117-5090f7fe23a1)<br>
 ![gif07](https://github.com/user-attachments/assets/615c292a-0683-40fb-b322-7b1a828a3d00)<br>
@@ -77,8 +85,20 @@ Note that this method may solve the problem, but the smoothness of the animation
 ![fig04](https://github.com/user-attachments/assets/a3be138f-f792-4b58-9815-ec3e1bca32aa)<br>
 ![pic05](https://github.com/user-attachments/assets/f81e5c21-f228-48e9-81db-a1d6d5b6f35e)
 
-### How to make the model huge or small
-under construction
+### How to change model size
+In object mode, change the scale of meshes and bones.<br>
+With the mesh or bone selected, press Ctrl + A and select Scale to apply it.<br>
+![gif19](https://github.com/user-attachments/assets/884a0612-a5a7-44c5-8935-92c3793538b0)
+When MDB exported and loaded, it was only fattened up and not scaled.<br>
+![pic06](https://github.com/user-attachments/assets/7cdfaa4d-3717-4dbf-a2eb-27768dbf1f8c)<br>
+In fact, it is necessary to edit the CAS (CANM) file as well as the MDB.<br>
+It would be nice if CAS file editing could be done in Blender, but it seemed difficult.<br>
+So I think the tentative approach would be to have the CAS converted to xml and have them use a tool I created a long time ago. ([discord link](https://discord.com/channels/207292314064781312/599213952865665044/1185841393579593811))<br>
+[Unnamed EDF Tool](https://github.com/AUK233/edf-tools) seems to have a model scaling tool, so you might want to check that out as well.
 
+If there is an easier way, I will update to that.<br>
+![pic07](https://github.com/user-attachments/assets/2be63db9-044a-4a10-acba-9b6a0214946e)
 
+### How to Edit Animation(under construction)
+I will try to edit CANM in Blender and if I can do it, I will leave a note about it.
 
