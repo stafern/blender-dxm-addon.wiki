@@ -32,7 +32,7 @@ Note that the game will naturally crash if you make the mistake of choosing betw
 If you want to change the position of the mesh, you can set the origin after moving it.
 ![gif04](https://github.com/user-attachments/assets/e2b64729-4e5b-4b52-b811-c7877c37c4f9)
 ![pic02](https://github.com/user-attachments/assets/247e8db5-3526-4a18-bfd8-85a6673d8a55)<br>
-Now, the preview display in Blender and the actual display in the game seem to be different.<br>
+Now, the preview display in Blender and the actual display in the game seem to be different.(Only the ICO sphere seems to be able to describe it normally.)<br>
 Perhaps to lighten the game process?<br>
 ![pic08](https://github.com/user-attachments/assets/4e4ef1e6-3a60-4b8b-b9d1-1838035c0332)
 ![pic09](https://github.com/user-attachments/assets/c151be18-2df2-4e19-8aec-1cb269d49834)<br>
