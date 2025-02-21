@@ -18,7 +18,9 @@ The writer has no general 3D modeling experience, so please point out any errors
 # 0.Exercise: simply add a mesh
 0-1. Import the base model file.<br>
 It might be a good idea to export as is without doing anything first and see if the game can be loaded.<br><br>
-0-2. Try adding a mesh. It can be anything.
+0-2. Try adding a mesh. ~~It can be anything.~~<br>
+Cylinder and Cone seem to cause errors on output.
+
 ![gif01](https://github.com/user-attachments/assets/785b8c90-66de-4779-b86f-93a5122692b4)<br>
 0-3. Parent the added mesh to the base model.(Drag and drop while holding Shift)
 ![gif02](https://github.com/user-attachments/assets/9ee02325-547e-4b9f-9c14-642ea5d23219)<br>
@@ -27,10 +29,17 @@ It might be a good idea to export as is without doing anything first and see if 
 0-5. Export mdb.<br>
 Note that the game will naturally crash if you make the mistake of choosing between EDF5 and EDF6 formats when exporting.<br>
 ![pic01](https://github.com/user-attachments/assets/83af473b-d267-44f1-ba81-175d4f3d6e6b)<br>
-Now I don't know why there are transparent areas in the textures.<br><br>
 If you want to change the position of the mesh, you can set the origin after moving it.
 ![gif04](https://github.com/user-attachments/assets/e2b64729-4e5b-4b52-b811-c7877c37c4f9)
-![pic02](https://github.com/user-attachments/assets/247e8db5-3526-4a18-bfd8-85a6673d8a55)
+![pic02](https://github.com/user-attachments/assets/247e8db5-3526-4a18-bfd8-85a6673d8a55)<br>
+Now, the preview display in Blender and the actual display in the game seem to be different.<br>
+Perhaps to lighten the game process?<br>
+![pic08](https://github.com/user-attachments/assets/4e4ef1e6-3a60-4b8b-b9d1-1838035c0332)
+![pic09](https://github.com/user-attachments/assets/c151be18-2df2-4e19-8aec-1cb269d49834)<br>
+In edit mode, pressing Ctrl + T to triangulate the surface seems to allow for a drawing similar to the preview.<br><br>
+![gif20](https://github.com/user-attachments/assets/1a300a36-cd1c-43d4-ac0e-7eca6c8cca7e)
+![pic10](https://github.com/user-attachments/assets/7975a638-fc16-4e98-945d-8b22de947ce2)
+
 
 # Model Swapping
 ## 1.Model merging
