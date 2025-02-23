@@ -1,0 +1,5 @@
+No | Description | Picture
+:--- | :--- | :---:
+1 | In object mode, change the scale of meshes and bones.<br>With the mesh or bone selected, press Ctrl + A and select Scale to apply it.<br>| ![gif19](https://github.com/user-attachments/assets/884a0612-a5a7-44c5-8935-92c3793538b0)
+2 | When MDB exported and loaded, it was only fattened up and not scaled.| ![pic06](https://github.com/user-attachments/assets/7cdfaa4d-3717-4dbf-a2eb-27768dbf1f8c)
+3 | In fact, it is necessary to edit the CAS (CANM) file as well as the MDB.<br>It would be nice if CAS file editing could be done in Blender, but it seemed difficult.<br>So I think the tentative approach would be to have the CAS converted to xml and have them use a tool I created a long time ago. ([discord link](https://discord.com/channels/207292314064781312/599213952865665044/1185841393579593811))<br>[Unnamed EDF Tool](https://github.com/AUK233/edf-tools) seems to have a model scaling tool, so you might want to check that out as well.<br>If there is an easier way, I will update to that.<br> | ![pic07](https://github.com/user-attachments/assets/2be63db9-044a-4a10-acba-9b6a0214946e)
