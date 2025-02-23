@@ -1,0 +1,9 @@
+No | Description | Picture
+:--- | :--- | :---:
+1 | Once you have done this, it is OK to have the MDB exported, but remember to put the textures in the folder before creating the mrab file.| ![fig03](https://github.com/user-attachments/assets/e99260f2-5d53-4e64-8345-888ab464c05b)
+2 | Even if you only use textures for either the base model or the additional model, the image data is still in Blender and should be deleted.| ![gif16](https://github.com/user-attachments/assets/dd4bd07e-f645-41b4-9c29-2488f412eda5)
+3 | Anyway, the model should finally be loadable.<br>If you had skipped section 2 and deleted the vertex group, you would see a T-pose model. | ![pic03](https://github.com/user-attachments/assets/9504d027-72ed-4b2e-ab16-28c0779fc9c0)
+4 | If it seems to load without problems, the mesh of the base model can be erased. | ![gif15](https://github.com/user-attachments/assets/3b393184-6d04-4d19-b3f2-d1be6d2bb65d)
+5 | Completed. | ![pic04](https://github.com/user-attachments/assets/46a68bd3-7961-40f4-a398-19950d5809bf)
+ex 1 | If a beam is emitted from the body, it is likely that the weights in that area are out of whack. I think it can be fixed by implementing normalization in weight paint mode. | ![gif31](https://github.com/user-attachments/assets/f518bc1f-f517-49fa-9878-479e46c0a22f)
+ex 2 | If this does not cure the problem, the last resort is to convert the mdb file to xml and set BLENDWEIGHT to 1,0,0,0.<br>Note that this method may solve the problem, but the smoothness of the animation will be lost. | ![fig04](https://github.com/user-attachments/assets/a3be138f-f792-4b58-9815-ec3e1bca32aa)<br>![pic05](https://github.com/user-attachments/assets/f81e5c21-f228-48e9-81db-a1d6d5b6f35e)
