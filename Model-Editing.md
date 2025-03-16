@@ -15,12 +15,13 @@ The writer has no general 3D modeling experience, so please point out any errors
 * [Blender DXM Plugin](https://github.com/stafern/blender-dxm-addon)
 > Can import dxm files(EDF2017) in Blender.
 
-# Contents
+# MDB Editing
 * [Part 1 : Simply add a mesh](https://github.com/stafern/blender-dxm-addon/wiki/MDB-Editing-Part-1-:-Simply-add-a-mesh)
 * [Part 2 : Bone Editing and Skinning](https://github.com/stafern/blender-dxm-addon/wiki/MDB-Editing-Part-2-:-Bone-Editing-and-Skinning)
 * [Part 3 : Texturing and Exporting](https://github.com/stafern/blender-dxm-addon/wiki/MDB-Editing-Part-3-:-Texturing-and-Exporting)
 * [Part 4 : How to change model size](https://github.com/stafern/blender-dxm-addon/wiki/MDB-Editing-Part-4-:-How-to-change-model-size)
 
-# Future Plans
-I will try to edit CANM in Blender and if I can do it, I will leave a note about it.
+# CANM Editing
+* [Animation editing Part 1](https://github.com/stafern/blender-dxm-addon/wiki/Animation-editing-(CANM-editing)-Part-1)
+* [Animation editing Part 2](https://github.com/stafern/blender-dxm-addon/wiki/Animation-editing-(CANM-editing)-Part-2)
 
