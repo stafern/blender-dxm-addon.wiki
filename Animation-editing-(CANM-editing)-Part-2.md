@@ -1,14 +1,16 @@
 No | Description | Picture
 :--- | :--- | :---:
-1||
-1||
-1||
-1||
-1||
-1||
-1||
-1||
-1||
-1||
-1||
-1||
+1|This time, we will actually create an animation.<br>The goal is shown on the right.|![pic12](https://github.com/user-attachments/assets/d2cfdf4d-1bbd-4f06-b68c-024f57264f01)
+2|Select the "recoil_throw1_whole" animation.<br>Select all bones and delete any existing keyframes.|![gif36](https://github.com/user-attachments/assets/c18fa71c-c626-4d78-aa33-49162b386a46)
+3|First, create a pose for Frame 01.<br><br>Select all bones and reset the pose from Pose > Clear Transform > All.<br>When the pose is complete, select all bones, right click > Insert Keyframe > Location & Rotation|![gif37](https://github.com/user-attachments/assets/717a20b9-69b9-40c6-9a13-f293605a1798)
+4|Frame 05 is next.<br><br>We move the frame position to 05 and move the bones so that they are in the pose of frame 05.|![gif38](https://github.com/user-attachments/assets/aa801227-1a42-4fd9-8c9a-10e020864b42)
+5|When the pose is complete, select all bones, right click > Insert Keyframe > Location & Rotation|![gif39](https://github.com/user-attachments/assets/57b67a74-3581-42dd-9f70-7b5b77e7d012)
+6|Now it animates from frame 01 to frame 05.<br>Of course, you can change the speed of the animation by moving keyframes.|![gif40](https://github.com/user-attachments/assets/fefba631-76f1-4520-9675-ebc3037acb0d)
+7|In the same way, frame 15 is created.|![gif41](https://github.com/user-attachments/assets/3b7b0be4-b74e-461f-b082-8342a42f9861)
+8|Same for frame 25.|![gif42](https://github.com/user-attachments/assets/cd0ceb82-f606-4d9f-93ec-5fb7adf3ee52)
+9|frame 32.|![gif43](https://github.com/user-attachments/assets/9d4e05a4-08d8-4265-b1b9-2aad049bc606)
+10|frame 40.|![gif44](https://github.com/user-attachments/assets/df3c56d5-2ee4-4d98-85b9-a3214f460d98)
+11|For the last frame 67, let's copy the other poses.<br>Display other animated poses, select a bone, right-click > Copy pose|![gif45](https://github.com/user-attachments/assets/7343b3c1-db68-41d2-a50f-de31f58abc7a)
+12|We move the frame position to 67, right-click > Paste pose.<br>Right click again, Insert Keyframe > Location & Rotation|![gif46](https://github.com/user-attachments/assets/6d72ba7d-9324-49c4-a790-f595393c5717)
+13|Now that the animation is complete, let's export the CANM, convert it to CAS, and load it in the game.|![gif47](https://github.com/user-attachments/assets/b45c50df-56de-457e-8bf0-c16842e3259f)
+14|Completion.<br><br>This is just an example, and there may be easier ways to do it.<br>Also, there are various add-ons for animation that you can try.|![gif48](https://github.com/user-attachments/assets/3954636a-d2d2-49f4-9c99-e702fdb2c420)
